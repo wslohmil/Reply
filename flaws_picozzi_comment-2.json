@@ -1,0 +1,80 @@
+{
+  "title": "Claimed flaws in the counterexamples of Picozzi (2026) to Lohmiller & Slotine (2026)",
+  "subject": {
+    "doi": "10.1098/rspa.2026.0420",
+    "citation": "D. Picozzi, Proc. R. Soc. A 482(2352): 20260420 (published 23 Dec 2026)",
+    "role": "Comment"
+  },
+  "target_paper": {
+    "doi": "10.1098/rspa.2025.0413",
+    "citation": "W. Lohmiller & J.-J. Slotine, Proc. R. Soc. A 482: 20250413 (2026)"
+  },
+  "source_of_claims": {
+    "arxiv": "2401.03464v3",
+    "url": "https://arxiv.org/abs/2401.03464",
+    "title": "Reply to 'Comment on Computing quantum waves exactly from classical action (2026) by Lohmiller and Slotine'",
+    "authors": [
+      "Winfried Lohmiller",
+      "Jean-Jacques Slotine"
+    ],
+    "v3_date": "2026-12-24"
+  },
+  "attribution_note": "The flaws below are the claims made by the Reply's authors.",
+  "points_conceded_in_reply": [
+    {
+      "section": "2 (Madelung-Bohm residual)",
+      "summary": "Reply says it is consistent with their Correction (Proc. R. Soc. A 483:20260669): Lemma 3.1 relies on a harmonic propagated square-root density, which was not properly highlighted."
+    },
+    {
+      "section": "3 (Examples in original paper)",
+      "summary": "Reply agrees all original examples satisfy the harmonicity condition and are correct."
+    }
+  ],
+  "claimed_flaws": [
+    {
+      "id": "S4-1",
+      "location": "Section 4, single-branch propagator counterexample",
+      "claim": "Counterexample uses both an initial position x0 and an initial momentum p0 (below eq. 4.1). Lemma 3.1 does not allow defining both; it is one or the other."
+    },
+    {
+      "id": "S4-2",
+      "location": "Section 4, eq. 4.6",
+      "claim": "No explicit action phi = S(x,t,x0 XOR p0) is provided, as Lemma 3.1 requires."
+    },
+    {
+      "id": "S4-3",
+      "location": "Section 4",
+      "claim": "No domain of definition is given beyond the starting point and time where the Schrodinger equation is actually fulfilled."
+    },
+    {
+      "id": "S4-4",
+      "location": "Section 4",
+      "claim": "Even if fixed, it would not be a counterexample to the Correction, since density harmonicity or time-scaling is not discussed. Reply also says the section has 'some internal inconsistencies'."
+    },
+    {
+      "id": "S5-1",
+      "location": "Section 5, oscillator transformation / 2D quartic example",
+      "claim": "Targets Theorem 3 and the 2D quartic example of version 1 of arXiv 'Exact computation of quantum wave functions for nonlinear potentials', which are outside the scope of the original paper, the Correction and the discussion."
+    },
+    {
+      "id": "S5-2",
+      "location": "Section 5, eqs. 5.2-5.6 and conclusion",
+      "claim": "Reply does not dispute the derivation for 2->2 holomorphic maps (or the 1->1 case), but says the time-scaling construction uses harmonic N x M maps with M>=N, and a general eikonal equation needs M>N (e.g. Kustaanheimo-Stiefel for hydrogen, N=3, M=4). The comment misses M>N, so its claim that no such coordinate transformation exists is incorrect, as are related parts of its abstract and introduction."
+    }
+  ],
+  "additional_context": {
+    "statement": "The Reply states the current version of the nonlinear-potentials paper removes the need for density harmonicity or time-scaling by using a classical viscous Hamiltonian continuum.",
+    "reference": {
+      "authors": [
+        "W. Lohmiller",
+        "J.-J. Slotine"
+      ],
+      "title": "Exact computation of quantum wave functions for nonlinear potentials",
+      "year": 2026,
+      "arxiv": "2609.14480",
+      "doi": "10.48550/arXiv.2609.14480",
+      "cited_as": "Reference [3] in arXiv:2401.03464v3"
+    }
+  },
+  "comment_s_own_position": "Picozzi's comment argues Lemma 3.1 omits the amplitude-curvature term (nabla^2 sqrt(rho) = 0 needed) and gives a single-branch counterexample with V(x)=x^4/(4(1+x^2)), p0=0, residual (3/4)hbar^2 t^2 at x=0."
+}
